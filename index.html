@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Air Quality Map</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f0f8ff;
+      margin: 0;
+    }
+
+    h2 {
+      color: #004080;
+      padding: 20px;
+    }
+
+    #map-container {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-left: 300px;
+    }
+
+    object {
+      width: 100%;
+      max-width: 1000px;
+      height: 100%;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Tooltip styling */
+    #tooltip {
+      position: absolute;
+      background: white;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+      display: none;
+      font-size: 14px;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>India Air Quality Map</h2>
+
+  <div id="map-container">
+    <object id="indiaMap" data="india.svg" type="image/svg+xml"></object>
+    <div id="tooltip"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
